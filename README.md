@@ -30,6 +30,7 @@ I work on LLM and agentic inference: making models answer faster and agents wait
 
 | PR | Proposed change | Issue |
 | --- | --- | --- |
+| [Dynamo#19672](https://github.com/ai-dynamo/dynamo/pull/19672) | Use `int64` index grids to avoid overflow when generating synthetic videos with NumPy 2. | [#16156](https://github.com/ai-dynamo/dynamo/issues/16156) |
 | [AIPerf#1768](https://github.com/ai-dynamo/aiperf/pull/1768) | Size synthetic images and videos by visual token count. | — |
 | [Dynamo#19016](https://github.com/ai-dynamo/dynamo/pull/19016) | Let FileStore delete a missing key without an error. | [#19014](https://github.com/ai-dynamo/dynamo/issues/19014) |
 | [Dynamo#19013](https://github.com/ai-dynamo/dynamo/pull/19013) | Clarify that the Mocker runs at normal speed with `--speedup-ratio 0`. | [#19012](https://github.com/ai-dynamo/dynamo/issues/19012) |
@@ -51,6 +52,7 @@ I work on LLM and agentic inference: making models answer faster and agents wait
 - **Merged · 2026-11-25 (UTC+8)** · [Dynamo#18600](https://github.com/ai-dynamo/dynamo/pull/18600) — use uint8 frames for video-only requests when the model expects NumPy video ([issue #18599](https://github.com/ai-dynamo/dynamo/issues/18599); closed).
 - **Merged · 2026-11-11 (UTC+8)** · [Dynamo#18442](https://github.com/ai-dynamo/dynamo/pull/18442) — mixed image/video requests ([issue #18441](https://github.com/ai-dynamo/dynamo/issues/18441); closed).
 - **Merged · 2026-11-11 (UTC+8)** · [Dynamo#17943](https://github.com/ai-dynamo/dynamo/pull/17943) — unused LLaVA transceiver config ([issue #17015](https://github.com/ai-dynamo/dynamo/issues/17015); closed).
+- Open PR · [Dynamo#19672](https://github.com/ai-dynamo/dynamo/pull/19672) — widen synthetic video index grids from `uint16` to `int64` for NumPy 2 ([issue #16156](https://github.com/ai-dynamo/dynamo/issues/16156); open).
 - Open PR · [AIPerf#1768](https://github.com/ai-dynamo/aiperf/pull/1768) — derive image and video dimensions from `vis_tokens` in `dag_jsonl` benchmarks for Qwen3-VL and Qwen2.5-VL.
 - Open PR · [Dynamo#19016](https://github.com/ai-dynamo/dynamo/pull/19016) — idempotent FileStore delete ([issue #19014](https://github.com/ai-dynamo/dynamo/issues/19014); open).
 - Open PR · [Dynamo#19013](https://github.com/ai-dynamo/dynamo/pull/19013) — Mocker `--speedup-ratio 0` timing docs ([issue #19012](https://github.com/ai-dynamo/dynamo/issues/19012); open).
@@ -61,7 +63,6 @@ I work on LLM and agentic inference: making models answer faster and agents wait
 **Additional reports**
 
 - Open issue · [Dynamo#16768](https://github.com/ai-dynamo/dynamo/issues/16768) — multimodal preprocessing blocks token streaming.
-- Open issue · [Dynamo#16156](https://github.com/ai-dynamo/dynamo/issues/16156) — synthetic-video overflow with NumPy 2.
 - Open issue · [TRT-LLM#20141](https://github.com/NVIDIA/TensorRT-LLM/issues/20141) — video sampling and timestamp metadata.
 - Open issue · [Dynamo#16155](https://github.com/ai-dynamo/dynamo/issues/16155) — encode-worker request-ack timeout.
 - Open issue · [Dynamo#16154](https://github.com/ai-dynamo/dynamo/issues/16154) — redundant decode-side video processing.
