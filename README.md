@@ -30,6 +30,8 @@ I work on LLM and agentic inference: making models answer faster and agents wait
 
 | PR | Proposed change | Issue |
 | --- | --- | --- |
+| [SGLang#54399](https://github.com/sgl-project/sglang/pull/54399) | Skip the local file write check when HiCache NIXL automatically selects object storage. | — |
+| [Dynamo#19782](https://github.com/ai-dynamo/dynamo/pull/19782) | Let opt-in vLLM connectors start decode with router bootstrap information before prefill finishes. | [#19443](https://github.com/ai-dynamo/dynamo/issues/19443) |
 | [Dynamo#19672](https://github.com/ai-dynamo/dynamo/pull/19672) | Use `int64` index grids to avoid overflow when generating synthetic videos with NumPy 2. | [#16156](https://github.com/ai-dynamo/dynamo/issues/16156) |
 | [AIPerf#1768](https://github.com/ai-dynamo/aiperf/pull/1768) | Size synthetic images and videos by visual token count. | — |
 | [Dynamo#19016](https://github.com/ai-dynamo/dynamo/pull/19016) | Let FileStore delete a missing key without an error. | [#19014](https://github.com/ai-dynamo/dynamo/issues/19014) |
@@ -52,6 +54,8 @@ I work on LLM and agentic inference: making models answer faster and agents wait
 - **Merged · 2026-11-25 (UTC+8)** · [Dynamo#18600](https://github.com/ai-dynamo/dynamo/pull/18600) — use uint8 frames for video-only requests when the model expects NumPy video ([issue #18599](https://github.com/ai-dynamo/dynamo/issues/18599); closed).
 - **Merged · 2026-11-11 (UTC+8)** · [Dynamo#18442](https://github.com/ai-dynamo/dynamo/pull/18442) — mixed image/video requests ([issue #18441](https://github.com/ai-dynamo/dynamo/issues/18441); closed).
 - **Merged · 2026-11-11 (UTC+8)** · [Dynamo#17943](https://github.com/ai-dynamo/dynamo/pull/17943) — unused LLaVA transceiver config ([issue #17015](https://github.com/ai-dynamo/dynamo/issues/17015); closed).
+- Open PR · [SGLang#54399](https://github.com/sgl-project/sglang/pull/54399) — check local storage for writes only when HiCache NIXL selects a file backend, not when `auto` selects `OBJ`.
+- Open PR · [Dynamo#19782](https://github.com/ai-dynamo/dynamo/pull/19782) — pass router bootstrap information to opt-in vLLM connectors for decode while prefill is still running ([related issue #19443](https://github.com/ai-dynamo/dynamo/issues/19443)).
 - Open PR · [Dynamo#19672](https://github.com/ai-dynamo/dynamo/pull/19672) — widen synthetic video index grids from `uint16` to `int64` for NumPy 2 ([issue #16156](https://github.com/ai-dynamo/dynamo/issues/16156); open).
 - Open PR · [AIPerf#1768](https://github.com/ai-dynamo/aiperf/pull/1768) — derive image and video dimensions from `vis_tokens` in `dag_jsonl` benchmarks for Qwen3-VL and Qwen2.5-VL.
 - Open PR · [Dynamo#19016](https://github.com/ai-dynamo/dynamo/pull/19016) — idempotent FileStore delete ([issue #19014](https://github.com/ai-dynamo/dynamo/issues/19014); open).
