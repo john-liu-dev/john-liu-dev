@@ -30,6 +30,8 @@ I work on LLM and agentic inference: making models answer faster and agents wait
 
 | PR | Proposed change | Issue |
 | --- | --- | --- |
+| [InferenceX#5380](https://github.com/SemiAnalysisAI/InferenceX/pull/5380) | Add an AgentX benchmark configuration for GLM-5.3 FP8 on H200 using SGLang MTP and HiCache. | — |
+| [SGLang#55232](https://github.com/sgl-project/sglang/pull/55232) | Document how to deploy GLM-5.3 FP8 with HiCache on H200. | — |
 | [AIPerf#1782](https://github.com/ai-dynamo/aiperf/pull/1782) | Honor each spawned child conversation’s first-turn delay during DAG replay. | — |
 | [SGLang#54567](https://github.com/sgl-project/sglang/pull/54567) (Draft) | Reject a prefill or decode worker at registration if its transfer backend conflicts with a peer in the same pool. | — |
 | [SGLang#54399](https://github.com/sgl-project/sglang/pull/54399) (Draft) | Skip the local file write check when HiCache NIXL automatically selects object storage. | — |
@@ -56,6 +58,8 @@ I work on LLM and agentic inference: making models answer faster and agents wait
 - **Merged · 2026-11-25 (UTC+8)** · [Dynamo#18600](https://github.com/ai-dynamo/dynamo/pull/18600) — use uint8 frames for video-only requests when the model expects NumPy video ([issue #18599](https://github.com/ai-dynamo/dynamo/issues/18599); closed).
 - **Merged · 2026-11-11 (UTC+8)** · [Dynamo#18442](https://github.com/ai-dynamo/dynamo/pull/18442) — mixed image/video requests ([issue #18441](https://github.com/ai-dynamo/dynamo/issues/18441); closed).
 - **Merged · 2026-11-11 (UTC+8)** · [Dynamo#17943](https://github.com/ai-dynamo/dynamo/pull/17943) — unused LLaVA transceiver config ([issue #17015](https://github.com/ai-dynamo/dynamo/issues/17015); closed).
+- Open PR · [InferenceX#5380](https://github.com/SemiAnalysisAI/InferenceX/pull/5380) — add an AgentX benchmark configuration for GLM-5.3 FP8 on a single 8×H200 node with SGLang MTP and HiCache.
+- Open PR · [SGLang#55232](https://github.com/sgl-project/sglang/pull/55232) — document the H200 deployment settings for GLM-5.3 FP8, including attention backends, chunked prefill and HiCache sizing.
 - Open PR · [AIPerf#1782](https://github.com/ai-dynamo/aiperf/pull/1782) — schedule each `SPAWN` child’s first turn after its configured delay in `dag_jsonl` replay.
 - Draft PR · [SGLang#54567](https://github.com/sgl-project/sglang/pull/54567) — check for conflicting transfer backends when registering prefill or decode workers for the same model and version group. Workers that omit the backend remain compatible.
 - Draft PR · [SGLang#54399](https://github.com/sgl-project/sglang/pull/54399) — check local storage for writes only when HiCache NIXL selects a file backend, not when `auto` selects `OBJ`.
