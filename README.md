@@ -30,8 +30,9 @@ I work on LLM and agentic inference: making models answer faster and agents wait
 
 | PR | Proposed change | Issue |
 | --- | --- | --- |
+| [Dynamo#20135](https://github.com/ai-dynamo/dynamo/pull/20135) | Refresh a stale model card when a lagging Kubernetes discovery watch misses its replacement under the same ID. | [#20100](https://github.com/ai-dynamo/dynamo/issues/20100) |
+| [Dynamo#20134](https://github.com/ai-dynamo/dynamo/pull/20134) (Draft) | Offer base64 encoding for binary fields in KV event recovery snapshots while keeping the default JSON byte arrays. | [#19941](https://github.com/ai-dynamo/dynamo/issues/19941) |
 | [InferenceX#5380](https://github.com/SemiAnalysisAI/InferenceX/pull/5380) | Add an AgentX benchmark configuration for GLM-5.3 FP8 on H200 using SGLang MTP and HiCache. | — |
-| [SGLang#55232](https://github.com/sgl-project/sglang/pull/55232) | Document how to deploy GLM-5.3 FP8 with HiCache on H200. | — |
 | [AIPerf#1782](https://github.com/ai-dynamo/aiperf/pull/1782) | Honor each spawned child conversation’s first-turn delay during DAG replay. | — |
 | [SGLang#54567](https://github.com/sgl-project/sglang/pull/54567) (Draft) | Reject a prefill or decode worker at registration if its transfer backend conflicts with a peer in the same pool. | — |
 | [SGLang#54399](https://github.com/sgl-project/sglang/pull/54399) (Draft) | Skip the local file write check when HiCache NIXL automatically selects object storage. | — |
@@ -58,8 +59,9 @@ I work on LLM and agentic inference: making models answer faster and agents wait
 - **Merged · 2026-11-25 (UTC+8)** · [Dynamo#18600](https://github.com/ai-dynamo/dynamo/pull/18600) — use uint8 frames for video-only requests when the model expects NumPy video ([issue #18599](https://github.com/ai-dynamo/dynamo/issues/18599); closed).
 - **Merged · 2026-11-11 (UTC+8)** · [Dynamo#18442](https://github.com/ai-dynamo/dynamo/pull/18442) — mixed image/video requests ([issue #18441](https://github.com/ai-dynamo/dynamo/issues/18441); closed).
 - **Merged · 2026-11-11 (UTC+8)** · [Dynamo#17943](https://github.com/ai-dynamo/dynamo/pull/17943) — unused LLaVA transceiver config ([issue #17015](https://github.com/ai-dynamo/dynamo/issues/17015); closed).
+- Open PR · [Dynamo#20135](https://github.com/ai-dynamo/dynamo/pull/20135) — reconcile same-ID model card replacements after a Kubernetes discovery watch falls behind ([related issue #20100](https://github.com/ai-dynamo/dynamo/issues/20100)).
+- Draft PR · [Dynamo#20134](https://github.com/ai-dynamo/dynamo/pull/20134) — let peers request base64-encoded buffers in JSON recovery snapshots without changing the default wire format ([related issue #19941](https://github.com/ai-dynamo/dynamo/issues/19941)).
 - Open PR · [InferenceX#5380](https://github.com/SemiAnalysisAI/InferenceX/pull/5380) — add an AgentX benchmark configuration for GLM-5.3 FP8 on a single 8×H200 node with SGLang MTP and HiCache.
-- Open PR · [SGLang#55232](https://github.com/sgl-project/sglang/pull/55232) — document the H200 deployment settings for GLM-5.3 FP8, including attention backends, chunked prefill and HiCache sizing.
 - Open PR · [AIPerf#1782](https://github.com/ai-dynamo/aiperf/pull/1782) — schedule each `SPAWN` child’s first turn after its configured delay in `dag_jsonl` replay.
 - Draft PR · [SGLang#54567](https://github.com/sgl-project/sglang/pull/54567) — check for conflicting transfer backends when registering prefill or decode workers for the same model and version group. Workers that omit the backend remain compatible.
 - Draft PR · [SGLang#54399](https://github.com/sgl-project/sglang/pull/54399) — check local storage for writes only when HiCache NIXL selects a file backend, not when `auto` selects `OBJ`.
@@ -70,6 +72,7 @@ I work on LLM and agentic inference: making models answer faster and agents wait
 - Open PR · [Dynamo#19013](https://github.com/ai-dynamo/dynamo/pull/19013) — Mocker `--speedup-ratio 0` timing docs ([issue #19012](https://github.com/ai-dynamo/dynamo/issues/19012); open).
 - Open PR · [Dynamo#19011](https://github.com/ai-dynamo/dynamo/pull/19011) — contributor label links ([issue #19007](https://github.com/ai-dynamo/dynamo/issues/19007); open).
 - Open PR · [Dynamo#18224](https://github.com/ai-dynamo/dynamo/pull/18224) — KV-capacity-aware decode selection ([issue #18223](https://github.com/ai-dynamo/dynamo/issues/18223); open).
+- Closed, not merged · [SGLang#55232](https://github.com/sgl-project/sglang/pull/55232) — document the H200 deployment settings for GLM-5.3 FP8, including attention backends, chunked prefill and HiCache sizing.
 - Closed, not merged · [Dynamo#17016](https://github.com/ai-dynamo/dynamo/pull/17016) — Qwen3-VL transceiver config ([issue #17015](https://github.com/ai-dynamo/dynamo/issues/17015); closed).
 
 **Additional reports**
